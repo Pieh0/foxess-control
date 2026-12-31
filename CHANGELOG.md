@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- **Web login for accounts that need the v2 FoxESS login.** Some accounts are only known to FoxESS's newer login, so entering web credentials failed with "Username not found" (errno 41030) and real-time data could not be used. The web credentials form now has a **Web Login** choice. **Automatic** (the default, also for existing installs) tries the original login first and the v2 login only if the username is unknown there; **v1** or **v2** always uses that one.
+
 ## 1.0.23
 
 Consolidates the 1.0.23-beta.2 … beta.8 pre-releases (beta.1 and beta.7 were not published). Headline: schedules you make in the FoxESS app are left alone, discharge stays above the house load, Self Use keeps your Min SoC on grid, live data comes from the right inverter and the right grid direction, the regular data poll keeps running while live data stalls, and a window already over today means tomorrow.
