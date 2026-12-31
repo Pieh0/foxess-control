@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This is a test fork, not the original project.** FoxESS Control is made by [nicois](https://github.com/nicois), and all credit for it goes there. For normal use, install the original: **[nicois/foxess-control](https://github.com/nicois/foxess-control)**.
+>
+> This copy only exists to test one change: support for the newer (v2) FoxESS web login, which is being offered back to the original project. It isn't maintained separately and may be out of date or removed.
+
 # FoxESS Control
 
 A Home Assistant custom integration for monitoring and controlling FoxESS inverter battery modes.
